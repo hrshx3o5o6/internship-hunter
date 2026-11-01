@@ -1,0 +1,14 @@
+# Personal data — never commit these
+profile.md
+db/hunter.db
+db/*.db
+applications/
+outreach/
+reports/
+logs/
+tmp_*
+*.pdf
+.DS_Store
+__pycache__/
+*.pyc
+.env

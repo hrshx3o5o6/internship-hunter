@@ -1,0 +1,51 @@
+# Candidate Profile — EXAMPLE TEMPLATE
+# Copy this to profile.md and fill in your own real, honest facts.
+# This file is the single source of truth the agent drafts from — it will NEVER
+# invent facts not present here. The more specific and real this file is, the
+# better (and more honest) the generated applications/outreach will be.
+
+## Who you are
+- Name: <Your Name>
+- Education: <Degree, Major, University, expected graduation>
+- Target role: <e.g. "AI/ML/backend internship, Summer 2027 (May-Aug)">
+- Location preference: <e.g. "India-first, remote-secondary">
+
+## Contact
+- Email: <your real email address, used for outreach/application sends>
+- LinkedIn: <url>
+- GitHub: <url>
+- Resume (Google Drive share link, if you want it in outreach emails): <url>
+
+## Availability
+- Explicit availability window (include this verbatim in resumes/cover letters so
+  dates are unambiguous): <e.g. "Available May-Aug 2027">
+
+## Real projects (cite ONLY these — never invent one)
+### Project 1: <name>
+- What it is: <1-2 lines>
+- Your role / what you built: <specifics — stack, scale, metrics if real>
+- Link: <GitHub/demo url>
+- Best used for roles about: <e.g. "agent tooling, dev tools, browser automation, MCP">
+
+### Project 2: <name>
+...
+
+## Real work/internship experience
+### <Company/Role>
+- Dates: <>
+- What you actually did: <specifics, no embellishment>
+
+## Papers / publications (if any)
+- <title, venue, your role>
+
+## Resume variants (only add entries you actually maintain)
+- DEFAULT: `resume.pdf` — general-purpose
+- BACKEND: `resume-backend.pdf` — backend/infra-heavy roles (optional)
+- RESEARCH: `resume-research.pdf` — research/lab roles (optional)
+Map these in `db/db_utils.py`'s `RESUME_MAP` and point `RESUME_DIR` at wherever
+you keep them (default: `~/resumes`, override via `INTERNSHIP_HUNTER_RESUME_DIR`).
+
+## Things you will NOT answer without being asked (flag these in drafts instead of guessing)
+- Salary/stipend expectations
+- Visa/work-authorization status for a specific country
+- Any legal attestation, government ID, or payment-related form field
